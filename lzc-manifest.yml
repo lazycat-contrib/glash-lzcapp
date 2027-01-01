@@ -32,8 +32,8 @@ application:
             }
 services:
   glash:
-    # upstream: gangz1o/glash:3.9.0
-    image: docker.1ms.run/gangz1o/glash:3.9.0
+    # upstream: gangz1o/glash:3.9.1
+    image: docker.1ms.run/gangz1o/glash:3.9.1
     healthcheck:
       disable: true
     network_mode: host
